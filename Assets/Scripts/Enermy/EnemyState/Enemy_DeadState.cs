@@ -1,0 +1,36 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Enemy_DeadState : EnemyState
+{
+    private Collider2D col;
+
+    public Enemy_DeadState(Enemy enermy, StateMachine stateMachine, string animBoolName) : base(enermy, stateMachine, animBoolName)
+    {
+        col = enemy.GetComponent<Collider2D>();
+    }
+
+    public override void Enter()
+    {
+        base.Enter();
+
+        anim.enabled = false;
+        col.enabled = false;
+
+        rb.gravityScale = 12;
+        rb.velocity = new Vector2(rb.velocity.x, 15);
+
+        stateMachine.SwitchOffStateMachine();
+    }
+
+    public override void Exit()
+    {
+        base.Exit();
+    }
+
+    public override void Update()
+    {
+        base.Update();
+    }
+}

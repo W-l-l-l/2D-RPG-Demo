@@ -1,0 +1,37 @@
+{
+  "mcpServers": {
+    "TJGenerators": {
+      "httpUrl": "https://ai-generator.tuanjie.cn/mcp"
+    }
+  },
+  "contentGenerator": {
+    "overrides": {
+      "flashModel": {
+        "authType": "openai",
+        "chat_template_kwargs": {
+          "enable_thinking": false,
+          "enable_reasoning": false
+        },
+        "extra_body": {
+          "thinking": {
+            "type": "disabled"
+          }
+        }
+      },
+      "multimodalModel": {
+        "authType": "openai",
+        "chat_template_kwargs": {
+          "enable_thinking": false,
+          "enable_reasoning": false
+        },
+        "extra_body": {
+          "thinking": {
+            "type": "disabled"
+          }
+        }
+      }
+    }
+  },
+  "flashModel": "GLM 5.2",
+  "multimodalModel": "GLM 5.2"
+}
